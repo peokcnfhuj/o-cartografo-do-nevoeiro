@@ -1,0 +1,8 @@
+{
+  "name": "O Cartógrafo do Nevoeiro",
+  "description": "Explore ilhas mágicas, revele caminhos ocultos com sua lanterna e mapeie um mundo enevoado para salvar sua memória.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
